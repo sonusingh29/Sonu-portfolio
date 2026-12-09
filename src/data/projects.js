@@ -7,7 +7,7 @@ export const projects = [
       "AI-powered interview preparation platform with resume analysis, interview questions, authentication and credit-based payments.",
     tech: ["React", "Node.js", "MongoDB", "OpenAI"],
     icon: "🎯",
-    liveUrl: "",
+    liveUrl: "https://interview-ai-zeta-three.vercel.app/",
     githubUrl: "",
   },
   {
