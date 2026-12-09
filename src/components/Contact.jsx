@@ -1,7 +1,7 @@
 import { FaEnvelope, FaLinkedin, FaGithub, FaWhatsapp } from "react-icons/fa";
 import SectionHeading from "./SectionHeading";
 
-const email = "ravindarsahani3183@gmail.com"; 
+const email = "iamsonusingh29@gmail.com";
 
 export default function Contact() {
   return (
@@ -34,7 +34,7 @@ export default function Contact() {
 
           <div className="mt-4 grid gap-4 sm:grid-cols-3">
             <a
-              href="https://github.com/ravindarsahani3183"
+              href="https://github.com/YOUR_GITHUB_USERNAME"
               target="_blank"
               rel="noreferrer"
               className="flex items-center justify-center gap-2 rounded-xl border border-white/10 p-4 transition hover:border-violet-400/40"
@@ -43,7 +43,7 @@ export default function Contact() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/ravindar-sahani-896206256/"
+              href="https://www.linkedin.com/in/sonu-singh-4090b9201/"
               target="_blank"
               rel="noreferrer"
               className="flex items-center justify-center gap-2 rounded-xl border border-white/10 p-4 transition hover:border-violet-400/40"
@@ -52,7 +52,7 @@ export default function Contact() {
             </a>
 
             <a
-              href="https://wa.me/?text=Hi%20Ravindar%2C%20I%20would%20like%20to%20connect."
+              href="https://wa.me/918291337707?text=Hi%20Sonu%2C%20I%20would%20like%20to%20connect."
               target="_blank"
               rel="noreferrer"
               className="flex items-center justify-center gap-2 rounded-xl border border-white/10 p-4 transition hover:border-violet-400/40"

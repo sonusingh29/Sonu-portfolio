@@ -17,23 +17,25 @@ export default function About() {
                 Building with <span className="gradient-text">purpose.</span>
               </>
             }
-            description="I enjoy turning ideas into useful, responsive web applications."
+            description="I enjoy building scalable, secure, and reliable Java backend applications."
           />
 
           <p className="leading-8 text-slate-400">
-            My development experience includes React interfaces, reusable
-            components, API integration, access control, database-driven
-            applications, and collaboration with backend and QA teams.
-            I am also expanding my skills in AI integrations and RAG-based
-            applications.
+            Java Developer with 3 years of experience designing, developing, and
+            maintaining scalable backend applications using Core Java (Java 8+),
+            Spring Boot, Hibernate/JPA, and RESTful APIs. Proficient in building
+            microservices, securing endpoints with Spring Security (JWT),
+            optimizing SQL queries in PostgreSQL and MySQL, and writing unit
+            tests with JUnit. Backed by an M.Sc. in Computer Science with
+            hands-on exposure to Docker, Git, and Agile workflows.
           </p>
 
           <div className="mt-6 space-y-3">
             {[
-              "Reusable and maintainable React components",
-              "Responsive UI development",
-              "REST API integration",
-              "Frontend and backend collaboration",
+              "RESTful APIs & Microservices (Java 8+, Spring Boot)",
+              "Database & ORM Optimization (PostgreSQL, MySQL, Hibernate/JPA)",
+              "Security & Authentication (Spring Security, JWT)",
+              "Testing, DevOps & Agile Delivery (JUnit, Postman, Docker, Git)",
             ].map((item) => (
               <p key={item} className="flex items-center gap-3 text-slate-300">
                 <FaCheckCircle className="shrink-0 text-violet-400" />
@@ -52,7 +54,7 @@ export default function About() {
           <div className="space-y-5">
             {experience.map((item) => (
               <article
-                key={item.company}
+                key={`${item.company}-${item.role}`}
                 className="rounded-2xl border border-white/10 bg-white/[0.03] p-6"
               >
                 <p className="text-sm text-violet-300">{item.period}</p>

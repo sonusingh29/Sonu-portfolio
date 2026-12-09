@@ -6,13 +6,11 @@ export default function Footer() {
     <footer className="border-t border-white/10 px-5 py-7">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 text-center sm:flex-row">
         <p className="text-sm text-slate-500">
-          © {new Date().getFullYear()} Ravindar Sahani. Built with React &
-          Tailwind CSS.
-        </p>
-
+          © {new Date().getFullYear()} Sonu Ajay Singh. Built with Java Developer | Spring Boot | Hibernate | REST APIs | SQL 
+</p>
         <div className="flex items-center gap-5 text-slate-400">
           <a
-            href="https://github.com/ravindarsahani3183"
+            href="https://github.com/YOUR_GITHUB_USERNAME"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"
@@ -22,7 +20,7 @@ export default function Footer() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/ravindar-sahani-896206256/"
+            href="https://www.linkedin.com/in/sonu-singh-4090b9201/"
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"

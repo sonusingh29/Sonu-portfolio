@@ -29,10 +29,10 @@ export default function Navbar() {
           onClick={() => goToSection("#home")}
           className="flex items-center gap-2 text-xl font-extrabold"
         >
-          {/* <LuOrbit size={24} color="#A78BFA" /> */}
-          <LuCrown size={24} color="#A78BFA" />
-          {/* <FaCode className="text-violet-400" /> */}
-          <span>RS<span className="text-violet-400"></span></span>
+          {/* <LuOrbit size={24} color="#A78BFA" />
+          <LuCrown size={24} color="#A78BFA" /> */}
+          <FaCode className="text-violet-400" />
+          <span>SAS<span className="text-violet-400"></span></span>
         </Link>
 
         <div className="hidden items-center gap-7 md:flex">
